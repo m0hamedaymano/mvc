@@ -1,0 +1,15 @@
+﻿@model ProjectITI.Models.Category
+
+<h2>Delete Category</h2>
+
+<div>
+    <h4>Are you sure you want to delete this category?</h4>
+    <h5>@Model.Name</h5>
+    <p>@Model.Description</p>
+</div>
+
+<form action="~/Category/Delete/@Model.CategoryId" method="post">
+    <input type="hidden" name="CategoryId" value="@Model.CategoryId" />
+    <input type="submit" value="Delete" class="btn btn-danger" />
+    <a href="~/Category/Index" class="btn btn-secondary">Cancel</a>
+</form>
